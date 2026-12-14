@@ -1,0 +1,14 @@
+DEPLOY KE RENDER
+
+1. Upload seluruh isi folder ini ke satu repository GitHub.
+2. Di Render pilih New + > Web Service, lalu hubungkan repository.
+3. Root Directory: kosongkan jika app.py berada di root repository.
+   Jika folder proyek di dalam repository, isi: proyek_rumah_flask
+4. Runtime: Python 3.
+5. Build Command: pip install -r requirements.txt
+6. Start Command: gunicorn app:app
+7. Deploy.
+
+Catatan: SQLite pada filesystem standar hosting dapat bersifat sementara.
+Untuk menyimpan perubahan data secara persisten setelah restart/deploy,
+konfigurasikan persistent disk Render dan arahkan lokasi database ke disk tersebut.
